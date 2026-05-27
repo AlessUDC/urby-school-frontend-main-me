@@ -1,0 +1,902 @@
+[
+  {
+    "id": "a1",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-18",
+    "sender": "Dirección Académica",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a2",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-14",
+    "sender": "Coordinación General",
+    "target": "Docentes",
+    "priority": "Baja"
+  },
+  {
+    "id": "a3",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-04",
+    "sender": "Área de Tutoría",
+    "target": "Docentes",
+    "priority": "Baja"
+  },
+  {
+    "id": "a4",
+    "title": "Capacitación Docente Obligatoria",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-21",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a5",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-26",
+    "sender": "Coordinación de Deportes",
+    "target": "Primaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a6",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-04",
+    "sender": "Coordinación General",
+    "target": "Padres de Familia",
+    "priority": "Media"
+  },
+  {
+    "id": "a7",
+    "title": "Semana Cultural Institucional",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-14",
+    "sender": "Dirección Administrativa",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a8",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-10",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a9",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-08",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a10",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-22",
+    "sender": "Secretaría General",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a11",
+    "title": "Cambio de Horario Escolar",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-16",
+    "sender": "Coordinación de Deportes",
+    "target": "Padres de Familia",
+    "priority": "Baja"
+  },
+  {
+    "id": "a12",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-10",
+    "sender": "Dirección Académica",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a13",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-15",
+    "sender": "Área de Tutoría",
+    "target": "Todos",
+    "priority": "Alta"
+  },
+  {
+    "id": "a14",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-20",
+    "sender": "Área de Tutoría",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a15",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-18",
+    "sender": "Área de Tutoría",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a16",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-03",
+    "sender": "Área de Tutoría",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a17",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-06",
+    "sender": "Dirección Administrativa",
+    "target": "Secundaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a18",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-16",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Alta"
+  },
+  {
+    "id": "a19",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-11",
+    "sender": "Coordinación General",
+    "target": "Primaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a20",
+    "title": "Semana Cultural Institucional",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-23",
+    "sender": "Coordinación General",
+    "target": "Docentes",
+    "priority": "Media"
+  },
+  {
+    "id": "a21",
+    "title": "Semana Cultural Institucional",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-06",
+    "sender": "Coordinación General",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a22",
+    "title": "Reunión General de Padres de Familia",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-15",
+    "sender": "Coordinación de Deportes",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a23",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-06",
+    "sender": "Coordinación General",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a24",
+    "title": "Cambio de Horario Escolar",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-16",
+    "sender": "Coordinación General",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a25",
+    "title": "Semana Cultural Institucional",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-05",
+    "sender": "Área de Tutoría",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a26",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-23",
+    "sender": "Área de Tutoría",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a27",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-06",
+    "sender": "Área de Tutoría",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a28",
+    "title": "Cambio de Horario Escolar",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-21",
+    "sender": "Coordinación de Deportes",
+    "target": "Docentes",
+    "priority": "Media"
+  },
+  {
+    "id": "a29",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-06",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a30",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-06",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a31",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-06",
+    "sender": "Coordinación General",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a32",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-02",
+    "sender": "Área de Tutoría",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a33",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-12",
+    "sender": "Área de Tutoría",
+    "target": "Secundaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a34",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-17",
+    "sender": "Dirección Administrativa",
+    "target": "Secundaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a35",
+    "title": "Semana Cultural Institucional",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-13",
+    "sender": "Coordinación de Deportes",
+    "target": "Docentes",
+    "priority": "Baja"
+  },
+  {
+    "id": "a36",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-13",
+    "sender": "Dirección Académica",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a37",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-15",
+    "sender": "Secretaría General",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a38",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-03",
+    "sender": "Coordinación General",
+    "target": "Padres de Familia",
+    "priority": "Media"
+  },
+  {
+    "id": "a39",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-27",
+    "sender": "Coordinación General",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a40",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-17",
+    "sender": "Coordinación General",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a41",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-25",
+    "sender": "Coordinación General",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a42",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-11",
+    "sender": "Coordinación General",
+    "target": "Inicial",
+    "priority": "Alta"
+  },
+  {
+    "id": "a43",
+    "title": "Semana Cultural Institucional",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-23",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a44",
+    "title": "Semana Cultural Institucional",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-20",
+    "sender": "Dirección Académica",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a45",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-12",
+    "sender": "Dirección Administrativa",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a46",
+    "title": "Reunión General de Padres de Familia",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-05",
+    "sender": "Secretaría General",
+    "target": "Primaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a47",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-15",
+    "sender": "Área de Tutoría",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a48",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-21",
+    "sender": "Dirección Académica",
+    "target": "Primaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a49",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-07",
+    "sender": "Área de Tutoría",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a50",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-24",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a51",
+    "title": "Semana Cultural Institucional",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-09",
+    "sender": "Dirección Académica",
+    "target": "Primaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a52",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-27",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a53",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-12",
+    "sender": "Coordinación General",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a54",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-18",
+    "sender": "Secretaría General",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a55",
+    "title": "Semana Cultural Institucional",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-12",
+    "sender": "Dirección Académica",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a56",
+    "title": "Semana Cultural Institucional",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-10",
+    "sender": "Coordinación de Deportes",
+    "target": "Docentes",
+    "priority": "Alta"
+  },
+  {
+    "id": "a57",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-18",
+    "sender": "Dirección Administrativa",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a58",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-13",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a59",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-05",
+    "sender": "Secretaría General",
+    "target": "Primaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a60",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-20",
+    "sender": "Secretaría General",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a61",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-07",
+    "sender": "Coordinación General",
+    "target": "Docentes",
+    "priority": "Media"
+  },
+  {
+    "id": "a62",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-01",
+    "sender": "Dirección Administrativa",
+    "target": "Primaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a63",
+    "title": "Capacitación Docente Obligatoria",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-02",
+    "sender": "Dirección Administrativa",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a64",
+    "title": "Cambio de Horario Escolar",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-13",
+    "sender": "Secretaría General",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a65",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-05",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a66",
+    "title": "Semana Cultural Institucional",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-01",
+    "sender": "Secretaría General",
+    "target": "Inicial",
+    "priority": "Alta"
+  },
+  {
+    "id": "a67",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-25",
+    "sender": "Secretaría General",
+    "target": "Docentes",
+    "priority": "Media"
+  },
+  {
+    "id": "a68",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-18",
+    "sender": "Secretaría General",
+    "target": "Docentes",
+    "priority": "Baja"
+  },
+  {
+    "id": "a69",
+    "title": "Semana Cultural Institucional",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-21",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Alta"
+  },
+  {
+    "id": "a70",
+    "title": "Semana Cultural Institucional",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-25",
+    "sender": "Dirección Administrativa",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a71",
+    "title": "Cambio de Horario Escolar",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-19",
+    "sender": "Coordinación General",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a72",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-10",
+    "sender": "Dirección Académica",
+    "target": "Padres de Familia",
+    "priority": "Baja"
+  },
+  {
+    "id": "a73",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-23",
+    "sender": "Área de Tutoría",
+    "target": "Padres de Familia",
+    "priority": "Media"
+  },
+  {
+    "id": "a74",
+    "title": "Reunión General de Padres de Familia",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-09",
+    "sender": "Coordinación General",
+    "target": "Secundaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a75",
+    "title": "Semana Cultural Institucional",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-13",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a76",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-03",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a77",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-23",
+    "sender": "Coordinación General",
+    "target": "Inicial",
+    "priority": "Alta"
+  },
+  {
+    "id": "a78",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-22",
+    "sender": "Dirección Académica",
+    "target": "Secundaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a79",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-14",
+    "sender": "Dirección Administrativa",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a80",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-19",
+    "sender": "Coordinación de Deportes",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a81",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-16",
+    "sender": "Dirección Administrativa",
+    "target": "Padres de Familia",
+    "priority": "Baja"
+  },
+  {
+    "id": "a82",
+    "title": "Semana Cultural Institucional",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-14",
+    "sender": "Coordinación General",
+    "target": "Primaria",
+    "priority": "Alta"
+  },
+  {
+    "id": "a83",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Se solicita puntualidad y cumplimiento de las indicaciones comunicadas previamente por los responsables del área.",
+    "date": "2026-05-11",
+    "sender": "Coordinación General",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a84",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-20",
+    "sender": "Secretaría General",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a85",
+    "title": "Actualización de Protocolo de Talleres",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-28",
+    "sender": "Dirección Académica",
+    "target": "Todos",
+    "priority": "Media"
+  },
+  {
+    "id": "a86",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-09",
+    "sender": "Área de Tutoría",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a87",
+    "title": "Capacitación Docente Obligatoria",
+    "content": "Los estudiantes y padres de familia deberán revisar la plataforma virtual para conocer los detalles y fechas correspondientes.",
+    "date": "2026-05-08",
+    "sender": "Coordinación de Deportes",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a88",
+    "title": "Capacitación Docente Obligatoria",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-08",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a89",
+    "title": "Semana Cultural Institucional",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-26",
+    "sender": "Secretaría General",
+    "target": "Todos",
+    "priority": "Alta"
+  },
+  {
+    "id": "a90",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-27",
+    "sender": "Dirección Académica",
+    "target": "Inicial",
+    "priority": "Media"
+  },
+  {
+    "id": "a91",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-11",
+    "sender": "Área de Tutoría",
+    "target": "Padres de Familia",
+    "priority": "Alta"
+  },
+  {
+    "id": "a92",
+    "title": "Inicio del Periodo de Matrículas 2026",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-11",
+    "sender": "Coordinación de Deportes",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a93",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-18",
+    "sender": "Coordinación de Deportes",
+    "target": "Padres de Familia",
+    "priority": "Media"
+  },
+  {
+    "id": "a94",
+    "title": "Cambio de Horario Escolar",
+    "content": "Se informa a toda la comunidad educativa que las actividades programadas deberán realizarse siguiendo los lineamientos establecidos por la institución.",
+    "date": "2026-05-25",
+    "sender": "Coordinación de Deportes",
+    "target": "Secundaria",
+    "priority": "Media"
+  },
+  {
+    "id": "a95",
+    "title": "Semana Cultural Institucional",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-16",
+    "sender": "Coordinación General",
+    "target": "Docentes",
+    "priority": "Baja"
+  },
+  {
+    "id": "a96",
+    "title": "Campaña de Vacunación Escolar",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-15",
+    "sender": "Área de Tutoría",
+    "target": "Todos",
+    "priority": "Baja"
+  },
+  {
+    "id": "a97",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-02",
+    "sender": "Coordinación General",
+    "target": "Primaria",
+    "priority": "Baja"
+  },
+  {
+    "id": "a98",
+    "title": "Suspensión de Clases por Mantenimiento",
+    "content": "Los participantes deberán portar los materiales e implementos necesarios para el correcto desarrollo de las actividades.",
+    "date": "2026-05-18",
+    "sender": "Secretaría General",
+    "target": "Padres de Familia",
+    "priority": "Media"
+  },
+  {
+    "id": "a99",
+    "title": "Convocatoria a Concurso de Ciencia",
+    "content": "La dirección académica recuerda la importancia de mantener actualizados los datos personales en el sistema institucional.",
+    "date": "2026-05-05",
+    "sender": "Secretaría General",
+    "target": "Inicial",
+    "priority": "Baja"
+  },
+  {
+    "id": "a100",
+    "title": "Entrega de Libretas Virtuales",
+    "content": "Las coordinaciones respectivas han sido notificadas para asegurar el correcto desarrollo de las actividades escolares.",
+    "date": "2026-05-04",
+    "sender": "Secretaría General",
+    "target": "Primaria",
+    "priority": "Media"
+  }
+]

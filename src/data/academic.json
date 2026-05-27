@@ -1,0 +1,284 @@
+{
+  "inicial": [
+    {
+      "id": "g1",
+      "name": "1 Año",
+      "sections": [
+        {
+          "id": "s1",
+          "name": "Sección A",
+          "studentCount": 18,
+          "courseCount": 4
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "name": "2 Años",
+      "sections": [
+        {
+          "id": "s2",
+          "name": "Sección A",
+          "studentCount": 12,
+          "courseCount": 5
+        },
+        {
+          "id": "s3",
+          "name": "Sección B",
+          "studentCount": 12,
+          "courseCount": 4
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "name": "3 Años",
+      "sections": [
+        {
+          "id": "s4",
+          "name": "Sección A",
+          "studentCount": 10,
+          "courseCount": 6
+        },
+        {
+          "id": "s5",
+          "name": "Sección B",
+          "studentCount": 19,
+          "courseCount": 6
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "name": "4 Años",
+      "sections": [
+        {
+          "id": "s6",
+          "name": "Sección A",
+          "studentCount": 14,
+          "courseCount": 6
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "name": "5 Años",
+      "sections": [
+        {
+          "id": "s7",
+          "name": "Sección A",
+          "studentCount": 10,
+          "courseCount": 4
+        },
+        {
+          "id": "s8",
+          "name": "Sección B",
+          "studentCount": 19,
+          "courseCount": 6
+        },
+        {
+          "id": "s9",
+          "name": "Sección C",
+          "studentCount": 12,
+          "courseCount": 6
+        }
+      ]
+    }
+  ],
+  "primaria": [
+    {
+      "id": "g6",
+      "name": "1er Grado",
+      "sections": [
+        {
+          "id": "s10",
+          "name": "Sección A",
+          "studentCount": 27,
+          "courseCount": 7
+        },
+        {
+          "id": "s11",
+          "name": "Sección B",
+          "studentCount": 27,
+          "courseCount": 9
+        }
+      ]
+    },
+    {
+      "id": "g7",
+      "name": "2do Grado",
+      "sections": [
+        {
+          "id": "s12",
+          "name": "Sección A",
+          "studentCount": 21,
+          "courseCount": 8
+        },
+        {
+          "id": "s13",
+          "name": "Sección B",
+          "studentCount": 20,
+          "courseCount": 8
+        }
+      ]
+    },
+    {
+      "id": "g8",
+      "name": "3er Grado",
+      "sections": [
+        {
+          "id": "s14",
+          "name": "Sección A",
+          "studentCount": 23,
+          "courseCount": 7
+        },
+        {
+          "id": "s15",
+          "name": "Sección B",
+          "studentCount": 30,
+          "courseCount": 7
+        }
+      ]
+    },
+    {
+      "id": "g9",
+      "name": "4to Grado",
+      "sections": [
+        {
+          "id": "s16",
+          "name": "Sección A",
+          "studentCount": 23,
+          "courseCount": 7
+        },
+        {
+          "id": "s17",
+          "name": "Sección B",
+          "studentCount": 20,
+          "courseCount": 10
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "name": "5to Grado",
+      "sections": [
+        {
+          "id": "s18",
+          "name": "Sección A",
+          "studentCount": 24,
+          "courseCount": 8
+        },
+        {
+          "id": "s19",
+          "name": "Sección B",
+          "studentCount": 25,
+          "courseCount": 8
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "name": "6to Grado",
+      "sections": [
+        {
+          "id": "s20",
+          "name": "Sección A",
+          "studentCount": 24,
+          "courseCount": 10
+        },
+        {
+          "id": "s21",
+          "name": "Sección B",
+          "studentCount": 26,
+          "courseCount": 10
+        }
+      ]
+    }
+  ],
+  "secundaria": [
+    {
+      "id": "g12",
+      "name": "1er Año",
+      "sections": [
+        {
+          "id": "s22",
+          "name": "Sección A",
+          "studentCount": 30,
+          "courseCount": 13
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "name": "2do Año",
+      "sections": [
+        {
+          "id": "s23",
+          "name": "Sección A",
+          "studentCount": 29,
+          "courseCount": 11
+        },
+        {
+          "id": "s24",
+          "name": "Sección B",
+          "studentCount": 29,
+          "courseCount": 12
+        },
+        {
+          "id": "s25",
+          "name": "Sección C",
+          "studentCount": 26,
+          "courseCount": 10
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "name": "3er Año",
+      "sections": [
+        {
+          "id": "s26",
+          "name": "Sección A",
+          "studentCount": 25,
+          "courseCount": 12
+        },
+        {
+          "id": "s27",
+          "name": "Sección B",
+          "studentCount": 23,
+          "courseCount": 13
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "name": "4to Año",
+      "sections": [
+        {
+          "id": "s28",
+          "name": "Sección A",
+          "studentCount": 22,
+          "courseCount": 14
+        },
+        {
+          "id": "s29",
+          "name": "Sección B",
+          "studentCount": 26,
+          "courseCount": 14
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "name": "5to Año",
+      "sections": [
+        {
+          "id": "s30",
+          "name": "Sección A",
+          "studentCount": 30,
+          "courseCount": 10
+        }
+      ]
+    }
+  ]
+}

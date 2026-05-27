@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "1",
+    "courseCode": "CUR-001",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "2",
+    "courseCode": "CUR-002",
+    "name": "Educación Cívica",
+    "grade": "4to Secundaria",
+    "specialty": "Cívica",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "3",
+    "courseCode": "CUR-003",
+    "name": "Educación Cívica",
+    "grade": "5to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "4",
+    "courseCode": "CUR-004",
+    "name": "Geografía del Perú",
+    "grade": "3ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "5",
+    "courseCode": "CUR-005",
+    "name": "Biología y Química",
+    "grade": "1ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "6",
+    "courseCode": "CUR-006",
+    "name": "Arte y Cultura",
+    "grade": "1ro Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "7",
+    "courseCode": "CUR-007",
+    "name": "Geografía del Perú",
+    "grade": "3ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "8",
+    "courseCode": "CUR-008",
+    "name": "Historia Universal",
+    "grade": "5to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "9",
+    "courseCode": "CUR-009",
+    "name": "Educación Cívica",
+    "grade": "5to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "10",
+    "courseCode": "CUR-010",
+    "name": "Inglés Intermedio",
+    "grade": "2do Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "11",
+    "courseCode": "CUR-011",
+    "name": "Computación",
+    "grade": "3ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "12",
+    "courseCode": "CUR-012",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "13",
+    "courseCode": "CUR-013",
+    "name": "Historia Universal",
+    "grade": "3ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "14",
+    "courseCode": "CUR-014",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "15",
+    "courseCode": "CUR-015",
+    "name": "Geografía del Perú",
+    "grade": "2do Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "16",
+    "courseCode": "CUR-016",
+    "name": "Arte y Cultura",
+    "grade": "1ro Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "17",
+    "courseCode": "CUR-017",
+    "name": "Computación",
+    "grade": "3ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "18",
+    "courseCode": "CUR-018",
+    "name": "Inglés Intermedio",
+    "grade": "5to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "19",
+    "courseCode": "CUR-019",
+    "name": "Historia Universal",
+    "grade": "3ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "20",
+    "courseCode": "CUR-020",
+    "name": "Biología y Química",
+    "grade": "3ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "21",
+    "courseCode": "CUR-021",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "22",
+    "courseCode": "CUR-022",
+    "name": "Educación Cívica",
+    "grade": "5to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "23",
+    "courseCode": "CUR-023",
+    "name": "Biología y Química",
+    "grade": "4to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "24",
+    "courseCode": "CUR-024",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "25",
+    "courseCode": "CUR-025",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "26",
+    "courseCode": "CUR-026",
+    "name": "Biología y Química",
+    "grade": "2do Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "27",
+    "courseCode": "CUR-027",
+    "name": "Inglés Intermedio",
+    "grade": "3ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "28",
+    "courseCode": "CUR-028",
+    "name": "Biología y Química",
+    "grade": "2do Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "29",
+    "courseCode": "CUR-029",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "30",
+    "courseCode": "CUR-030",
+    "name": "Arte y Cultura",
+    "grade": "5to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "31",
+    "courseCode": "CUR-031",
+    "name": "Historia Universal",
+    "grade": "2do Secundaria",
+    "specialty": "Historia",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "32",
+    "courseCode": "CUR-032",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "33",
+    "courseCode": "CUR-033",
+    "name": "Historia Universal",
+    "grade": "4to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "34",
+    "courseCode": "CUR-034",
+    "name": "Biología y Química",
+    "grade": "5to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "35",
+    "courseCode": "CUR-035",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "36",
+    "courseCode": "CUR-036",
+    "name": "Computación",
+    "grade": "3ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "37",
+    "courseCode": "CUR-037",
+    "name": "Biología y Química",
+    "grade": "2do Secundaria",
+    "specialty": "Ciencias",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "38",
+    "courseCode": "CUR-038",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "39",
+    "courseCode": "CUR-039",
+    "name": "Arte y Cultura",
+    "grade": "2do Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "40",
+    "courseCode": "CUR-040",
+    "name": "Inglés Intermedio",
+    "grade": "5to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "41",
+    "courseCode": "CUR-041",
+    "name": "Física Aplicada",
+    "grade": "5to Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "42",
+    "courseCode": "CUR-042",
+    "name": "Inglés Intermedio",
+    "grade": "3ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "43",
+    "courseCode": "CUR-043",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "44",
+    "courseCode": "CUR-044",
+    "name": "Matemáticas Avanzadas",
+    "grade": "3ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "45",
+    "courseCode": "CUR-045",
+    "name": "Educación Cívica",
+    "grade": "2do Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "46",
+    "courseCode": "CUR-046",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "47",
+    "courseCode": "CUR-047",
+    "name": "Biología y Química",
+    "grade": "1ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "48",
+    "courseCode": "CUR-048",
+    "name": "Física Aplicada",
+    "grade": "5to Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "49",
+    "courseCode": "CUR-049",
+    "name": "Educación Cívica",
+    "grade": "2do Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "50",
+    "courseCode": "CUR-050",
+    "name": "Matemáticas Avanzadas",
+    "grade": "2do Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "51",
+    "courseCode": "CUR-051",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "52",
+    "courseCode": "CUR-052",
+    "name": "Lenguaje y Literatura",
+    "grade": "5to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "53",
+    "courseCode": "CUR-053",
+    "name": "Educación Cívica",
+    "grade": "1ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "54",
+    "courseCode": "CUR-054",
+    "name": "Historia Universal",
+    "grade": "5to Secundaria",
+    "specialty": "Historia",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "55",
+    "courseCode": "CUR-055",
+    "name": "Inglés Intermedio",
+    "grade": "2do Secundaria",
+    "specialty": "Idiomas",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "56",
+    "courseCode": "CUR-056",
+    "name": "Física Aplicada",
+    "grade": "5to Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "57",
+    "courseCode": "CUR-057",
+    "name": "Inglés Intermedio",
+    "grade": "5to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "58",
+    "courseCode": "CUR-058",
+    "name": "Arte y Cultura",
+    "grade": "2do Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "59",
+    "courseCode": "CUR-059",
+    "name": "Biología y Química",
+    "grade": "5to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "60",
+    "courseCode": "CUR-060",
+    "name": "Historia Universal",
+    "grade": "5to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "61",
+    "courseCode": "CUR-061",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "62",
+    "courseCode": "CUR-062",
+    "name": "Inglés Intermedio",
+    "grade": "1ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "63",
+    "courseCode": "CUR-063",
+    "name": "Historia Universal",
+    "grade": "2do Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "64",
+    "courseCode": "CUR-064",
+    "name": "Física Aplicada",
+    "grade": "4to Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "65",
+    "courseCode": "CUR-065",
+    "name": "Historia Universal",
+    "grade": "1ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "66",
+    "courseCode": "CUR-066",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "67",
+    "courseCode": "CUR-067",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "68",
+    "courseCode": "CUR-068",
+    "name": "Educación Cívica",
+    "grade": "4to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "69",
+    "courseCode": "CUR-069",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "70",
+    "courseCode": "CUR-070",
+    "name": "Historia Universal",
+    "grade": "4to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "71",
+    "courseCode": "CUR-071",
+    "name": "Inglés Intermedio",
+    "grade": "1ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "72",
+    "courseCode": "CUR-072",
+    "name": "Arte y Cultura",
+    "grade": "4to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "73",
+    "courseCode": "CUR-073",
+    "name": "Lenguaje y Literatura",
+    "grade": "3ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "74",
+    "courseCode": "CUR-074",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "75",
+    "courseCode": "CUR-075",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "76",
+    "courseCode": "CUR-076",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "77",
+    "courseCode": "CUR-077",
+    "name": "Lenguaje y Literatura",
+    "grade": "5to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "78",
+    "courseCode": "CUR-078",
+    "name": "Lenguaje y Literatura",
+    "grade": "5to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "79",
+    "courseCode": "CUR-079",
+    "name": "Inglés Intermedio",
+    "grade": "1ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "80",
+    "courseCode": "CUR-080",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "81",
+    "courseCode": "CUR-081",
+    "name": "Historia Universal",
+    "grade": "2do Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "82",
+    "courseCode": "CUR-082",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "83",
+    "courseCode": "CUR-083",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "84",
+    "courseCode": "CUR-084",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "85",
+    "courseCode": "CUR-085",
+    "name": "Geografía del Perú",
+    "grade": "3ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "86",
+    "courseCode": "CUR-086",
+    "name": "Geografía del Perú",
+    "grade": "2do Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "87",
+    "courseCode": "CUR-087",
+    "name": "Historia Universal",
+    "grade": "3ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "88",
+    "courseCode": "CUR-088",
+    "name": "Computación",
+    "grade": "4to Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "89",
+    "courseCode": "CUR-089",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "90",
+    "courseCode": "CUR-090",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "91",
+    "courseCode": "CUR-091",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "92",
+    "courseCode": "CUR-092",
+    "name": "Lenguaje y Literatura",
+    "grade": "3ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "93",
+    "courseCode": "CUR-093",
+    "name": "Física Aplicada",
+    "grade": "4to Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "94",
+    "courseCode": "CUR-094",
+    "name": "Geografía del Perú",
+    "grade": "3ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "95",
+    "courseCode": "CUR-095",
+    "name": "Computación",
+    "grade": "1ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "96",
+    "courseCode": "CUR-096",
+    "name": "Computación",
+    "grade": "3ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "97",
+    "courseCode": "CUR-097",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "98",
+    "courseCode": "CUR-098",
+    "name": "Física Aplicada",
+    "grade": "2do Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "99",
+    "courseCode": "CUR-099",
+    "name": "Geografía del Perú",
+    "grade": "4to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "100",
+    "courseCode": "CUR-100",
+    "name": "Historia Universal",
+    "grade": "4to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "101",
+    "courseCode": "CUR-101",
+    "name": "Arte y Cultura",
+    "grade": "2do Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "102",
+    "courseCode": "CUR-102",
+    "name": "Educación Cívica",
+    "grade": "4to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "103",
+    "courseCode": "CUR-103",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "104",
+    "courseCode": "CUR-104",
+    "name": "Matemáticas Avanzadas",
+    "grade": "3ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "105",
+    "courseCode": "CUR-105",
+    "name": "Educación Cívica",
+    "grade": "2do Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "106",
+    "courseCode": "CUR-106",
+    "name": "Lenguaje y Literatura",
+    "grade": "3ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "107",
+    "courseCode": "CUR-107",
+    "name": "Educación Cívica",
+    "grade": "3ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "108",
+    "courseCode": "CUR-108",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "109",
+    "courseCode": "CUR-109",
+    "name": "Historia Universal",
+    "grade": "5to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "110",
+    "courseCode": "CUR-110",
+    "name": "Inglés Intermedio",
+    "grade": "1ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "111",
+    "courseCode": "CUR-111",
+    "name": "Historia Universal",
+    "grade": "2do Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "112",
+    "courseCode": "CUR-112",
+    "name": "Lenguaje y Literatura",
+    "grade": "2do Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "113",
+    "courseCode": "CUR-113",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "114",
+    "courseCode": "CUR-114",
+    "name": "Geografía del Perú",
+    "grade": "2do Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "115",
+    "courseCode": "CUR-115",
+    "name": "Física Aplicada",
+    "grade": "1ro Secundaria",
+    "specialty": "Física",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "116",
+    "courseCode": "CUR-116",
+    "name": "Arte y Cultura",
+    "grade": "3ro Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "117",
+    "courseCode": "CUR-117",
+    "name": "Educación Cívica",
+    "grade": "1ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "118",
+    "courseCode": "CUR-118",
+    "name": "Física Aplicada",
+    "grade": "3ro Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "119",
+    "courseCode": "CUR-119",
+    "name": "Arte y Cultura",
+    "grade": "5to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "120",
+    "courseCode": "CUR-120",
+    "name": "Geografía del Perú",
+    "grade": "4to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "121",
+    "courseCode": "CUR-121",
+    "name": "Arte y Cultura",
+    "grade": "5to Secundaria",
+    "specialty": "Arte",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "122",
+    "courseCode": "CUR-122",
+    "name": "Historia Universal",
+    "grade": "1ro Secundaria",
+    "specialty": "Historia",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "123",
+    "courseCode": "CUR-123",
+    "name": "Computación",
+    "grade": "1ro Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "124",
+    "courseCode": "CUR-124",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "125",
+    "courseCode": "CUR-125",
+    "name": "Historia Universal",
+    "grade": "2do Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "126",
+    "courseCode": "CUR-126",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "127",
+    "courseCode": "CUR-127",
+    "name": "Lenguaje y Literatura",
+    "grade": "3ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "128",
+    "courseCode": "CUR-128",
+    "name": "Educación Cívica",
+    "grade": "4to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "129",
+    "courseCode": "CUR-129",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "130",
+    "courseCode": "CUR-130",
+    "name": "Arte y Cultura",
+    "grade": "5to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "131",
+    "courseCode": "CUR-131",
+    "name": "Educación Cívica",
+    "grade": "5to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "132",
+    "courseCode": "CUR-132",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "133",
+    "courseCode": "CUR-133",
+    "name": "Biología y Química",
+    "grade": "4to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "134",
+    "courseCode": "CUR-134",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "135",
+    "courseCode": "CUR-135",
+    "name": "Inglés Intermedio",
+    "grade": "2do Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "136",
+    "courseCode": "CUR-136",
+    "name": "Física Aplicada",
+    "grade": "1ro Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "137",
+    "courseCode": "CUR-137",
+    "name": "Inglés Intermedio",
+    "grade": "3ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "138",
+    "courseCode": "CUR-138",
+    "name": "Geografía del Perú",
+    "grade": "3ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "139",
+    "courseCode": "CUR-139",
+    "name": "Matemáticas Avanzadas",
+    "grade": "2do Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "140",
+    "courseCode": "CUR-140",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "141",
+    "courseCode": "CUR-141",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "142",
+    "courseCode": "CUR-142",
+    "name": "Física Aplicada",
+    "grade": "2do Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "143",
+    "courseCode": "CUR-143",
+    "name": "Educación Cívica",
+    "grade": "2do Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "144",
+    "courseCode": "CUR-144",
+    "name": "Historia Universal",
+    "grade": "1ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "145",
+    "courseCode": "CUR-145",
+    "name": "Computación",
+    "grade": "2do Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "146",
+    "courseCode": "CUR-146",
+    "name": "Biología y Química",
+    "grade": "5to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "147",
+    "courseCode": "CUR-147",
+    "name": "Inglés Intermedio",
+    "grade": "2do Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "148",
+    "courseCode": "CUR-148",
+    "name": "Biología y Química",
+    "grade": "1ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "149",
+    "courseCode": "CUR-149",
+    "name": "Biología y Química",
+    "grade": "3ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "150",
+    "courseCode": "CUR-150",
+    "name": "Educación Cívica",
+    "grade": "1ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "151",
+    "courseCode": "CUR-151",
+    "name": "Geografía del Perú",
+    "grade": "4to Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "152",
+    "courseCode": "CUR-152",
+    "name": "Historia Universal",
+    "grade": "4to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "153",
+    "courseCode": "CUR-153",
+    "name": "Geografía del Perú",
+    "grade": "5to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "154",
+    "courseCode": "CUR-154",
+    "name": "Arte y Cultura",
+    "grade": "3ro Secundaria",
+    "specialty": "Arte",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "155",
+    "courseCode": "CUR-155",
+    "name": "Lenguaje y Literatura",
+    "grade": "5to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "156",
+    "courseCode": "CUR-156",
+    "name": "Inglés Intermedio",
+    "grade": "4to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "157",
+    "courseCode": "CUR-157",
+    "name": "Arte y Cultura",
+    "grade": "5to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "158",
+    "courseCode": "CUR-158",
+    "name": "Inglés Intermedio",
+    "grade": "5to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "159",
+    "courseCode": "CUR-159",
+    "name": "Física Aplicada",
+    "grade": "2do Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "160",
+    "courseCode": "CUR-160",
+    "name": "Lenguaje y Literatura",
+    "grade": "1ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "161",
+    "courseCode": "CUR-161",
+    "name": "Geografía del Perú",
+    "grade": "4to Secundaria",
+    "specialty": "Geografía",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "162",
+    "courseCode": "CUR-162",
+    "name": "Educación Cívica",
+    "grade": "5to Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "163",
+    "courseCode": "CUR-163",
+    "name": "Física Aplicada",
+    "grade": "3ro Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "164",
+    "courseCode": "CUR-164",
+    "name": "Lenguaje y Literatura",
+    "grade": "5to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "165",
+    "courseCode": "CUR-165",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "166",
+    "courseCode": "CUR-166",
+    "name": "Educación Cívica",
+    "grade": "3ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "167",
+    "courseCode": "CUR-167",
+    "name": "Lenguaje y Literatura",
+    "grade": "3ro Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "168",
+    "courseCode": "CUR-168",
+    "name": "Educación Cívica",
+    "grade": "3ro Secundaria",
+    "specialty": "Cívica",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "169",
+    "courseCode": "CUR-169",
+    "name": "Arte y Cultura",
+    "grade": "4to Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "170",
+    "courseCode": "CUR-170",
+    "name": "Computación",
+    "grade": "2do Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "171",
+    "courseCode": "CUR-171",
+    "name": "Física Aplicada",
+    "grade": "1ro Secundaria",
+    "specialty": "Física",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "172",
+    "courseCode": "CUR-172",
+    "name": "Inglés Intermedio",
+    "grade": "4to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "173",
+    "courseCode": "CUR-173",
+    "name": "Matemáticas Avanzadas",
+    "grade": "4to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "174",
+    "courseCode": "CUR-174",
+    "name": "Inglés Intermedio",
+    "grade": "2do Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "175",
+    "courseCode": "CUR-175",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "176",
+    "courseCode": "CUR-176",
+    "name": "Matemáticas Avanzadas",
+    "grade": "1ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "177",
+    "courseCode": "CUR-177",
+    "name": "Historia Universal",
+    "grade": "5to Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "178",
+    "courseCode": "CUR-178",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Inactivo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "179",
+    "courseCode": "CUR-179",
+    "name": "Lenguaje y Literatura",
+    "grade": "4to Secundaria",
+    "specialty": "Lenguaje",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "180",
+    "courseCode": "CUR-180",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "181",
+    "courseCode": "CUR-181",
+    "name": "Historia Universal",
+    "grade": "3ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "182",
+    "courseCode": "CUR-182",
+    "name": "Biología y Química",
+    "grade": "4to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "183",
+    "courseCode": "CUR-183",
+    "name": "Biología y Química",
+    "grade": "1ro Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "184",
+    "courseCode": "CUR-184",
+    "name": "Biología y Química",
+    "grade": "4to Secundaria",
+    "specialty": "Ciencias",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "185",
+    "courseCode": "CUR-185",
+    "name": "Matemáticas Avanzadas",
+    "grade": "3ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "186",
+    "courseCode": "CUR-186",
+    "name": "Arte y Cultura",
+    "grade": "4to Secundaria",
+    "specialty": "Arte",
+    "status": "Inactivo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "187",
+    "courseCode": "CUR-187",
+    "name": "Computación",
+    "grade": "2do Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "188",
+    "courseCode": "CUR-188",
+    "name": "Biología y Química",
+    "grade": "2do Secundaria",
+    "specialty": "Ciencias",
+    "status": "Inactivo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "189",
+    "courseCode": "CUR-189",
+    "name": "Geografía del Perú",
+    "grade": "4to Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "190",
+    "courseCode": "CUR-190",
+    "name": "Matemáticas Avanzadas",
+    "grade": "3ro Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "191",
+    "courseCode": "CUR-191",
+    "name": "Arte y Cultura",
+    "grade": "1ro Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "192",
+    "courseCode": "CUR-192",
+    "name": "Arte y Cultura",
+    "grade": "3ro Secundaria",
+    "specialty": "Arte",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "193",
+    "courseCode": "CUR-193",
+    "name": "Historia Universal",
+    "grade": "3ro Secundaria",
+    "specialty": "Historia",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  },
+  {
+    "id": "194",
+    "courseCode": "CUR-194",
+    "name": "Matemáticas Avanzadas",
+    "grade": "2do Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Inactivo",
+    "hoursPerWeek": 5
+  },
+  {
+    "id": "195",
+    "courseCode": "CUR-195",
+    "name": "Geografía del Perú",
+    "grade": "1ro Secundaria",
+    "specialty": "Geografía",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "196",
+    "courseCode": "CUR-196",
+    "name": "Computación",
+    "grade": "4to Secundaria",
+    "specialty": "Tecnología",
+    "status": "Activo",
+    "hoursPerWeek": 2
+  },
+  {
+    "id": "197",
+    "courseCode": "CUR-197",
+    "name": "Educación Cívica",
+    "grade": "4to Secundaria",
+    "specialty": "Cívica",
+    "status": "Inactivo",
+    "hoursPerWeek": 3
+  },
+  {
+    "id": "198",
+    "courseCode": "CUR-198",
+    "name": "Inglés Intermedio",
+    "grade": "5to Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "199",
+    "courseCode": "CUR-199",
+    "name": "Matemáticas Avanzadas",
+    "grade": "5to Secundaria",
+    "specialty": "Matemáticas",
+    "status": "Activo",
+    "hoursPerWeek": 6
+  },
+  {
+    "id": "200",
+    "courseCode": "CUR-200",
+    "name": "Inglés Intermedio",
+    "grade": "1ro Secundaria",
+    "specialty": "Idiomas",
+    "status": "Activo",
+    "hoursPerWeek": 4
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "c1",
+    "courseName": "Aritmética",
+    "speciality": "Matemática",
+    "gradeName": "1er Año",
+    "sectionName": "Sección A",
+    "teacherName": "Alonso Valdivia",
+    "units": [
+      {
+        "id": "u1",
+        "name": "Bimestre I: Álgebra y Ecuaciones",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w1",
+            "name": "Semana 1: Ecuaciones Lineales",
+            "visible": true,
+            "materials": [
+              { "id": "m1", "title": "Guía Práctica de Ecuaciones Lineales", "type": "pdf", "fileSize": "2.4 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [],
+            "exams": [
+              {
+                "id": "ex1",
+                "title": "Práctica Calificada 1: Ecuaciones Lineales",
+                "examType": "digital",
+                "category": "practice",
+                "dueDate": "2026-05-24",
+                "visible": true,
+                "questions": [
+                  {
+                    "id": "q1",
+                    "type": "multiple",
+                    "text": "¿Cuál es el valor de x en la ecuación: 3x - 5 = 10?",
+                    "options": ["x = 5", "x = 3", "x = 2", "x = 1"],
+                    "correctOptionIndex": 0,
+                    "points": 5
+                  },
+                  {
+                    "id": "q2",
+                    "type": "multiple",
+                    "text": "Resuelve: 2(x + 4) = 16",
+                    "options": ["x = 2", "x = 4", "x = 6", "x = 8"],
+                    "correctOptionIndex": 1,
+                    "points": 5
+                  },
+                  {
+                    "id": "q3",
+                    "type": "written",
+                    "text": "Explica brevemente los pasos para despejar una incógnita en una ecuación lineal.",
+                    "points": 10
+                  }
+                ],
+                "submissions": [
+                  {
+                    "id": "sub_ex1_1",
+                    "studentId": "1",
+                    "studentName": "Lucía Mendoza",
+                    "submittedDate": "2026-05-20",
+                    "grade": 17,
+                    "status": "Calificado",
+                    "feedback": "Excelente desarrollo de la explicación conceptual.",
+                    "answers": [
+                      { "questionId": "q1", "selectedOption": 0 },
+                      { "questionId": "q2", "selectedOption": 1 },
+                      { "questionId": "q3", "writtenText": "Primero se agrupan los términos con incógnita a un lado y los independientes al otro. Luego se reduce y se pasa el coeficiente dividiendo." }
+                    ]
+                  },
+                  {
+                    "id": "sub_ex1_2",
+                    "studentId": "5",
+                    "studentName": "Elena Silva",
+                    "submittedDate": "2026-05-20",
+                    "grade": null,
+                    "status": "Pendiente",
+                    "feedback": "",
+                    "answers": [
+                      { "questionId": "q1", "selectedOption": 0 },
+                      { "questionId": "q2", "selectedOption": 0 },
+                      { "questionId": "q3", "writtenText": "Se pasan los números al otro lado restando." }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "w2",
+            "name": "Semana 2: Ecuaciones Cuadráticas",
+            "visible": true,
+            "materials": [
+              { "id": "m2", "title": "Video Explicativo: Ecuaciones Cuadráticas", "type": "video", "url": "https://youtube.com/watch?v=mock", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t1",
+                "title": "Resolución de Ecuaciones de 2do Grado",
+                "description": "Resolver los ejercicios de la página 45 a la 48 del libro de álgebra y adjuntar el procedimiento.",
+                "dueDate": "2026-06-15",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub1", "studentName": "Lucía Mendoza", "studentId": "1", "submittedDate": "2026-06-12", "fileName": "lucia_mendoza_ejercicios.pdf", "grade": 18, "status": "Calificado", "feedback": "Excelente trabajo, muy limpio el procedimiento." },
+                  { "id": "s_sub2", "studentName": "Elena Silva", "studentId": "5", "submittedDate": "2026-06-14", "fileName": "tarea_algebra_elena.pdf", "grade": 15, "status": "Calificado", "feedback": "Buen intento, pero revisa el ejercicio 4 donde fallaste en el signo." },
+                  { "id": "s_sub3", "studentName": "Carlos Ruiz", "studentId": "2", "submittedDate": "2026-06-15", "fileName": "matematica_tarea3.pdf", "grade": null, "status": "Pendiente", "feedback": "" }
+                ]
+              }
+            ],
+            "exams": [
+              {
+                "id": "ex2",
+                "title": "Examen Parcial I: Álgebra y Ecuaciones",
+                "examType": "physical",
+                "category": "parcial",
+                "dueDate": "2026-05-26",
+                "visible": true,
+                "submissions": [
+                  {
+                    "id": "sub_ex2_1",
+                    "studentId": "1",
+                    "studentName": "Lucía Mendoza",
+                    "submittedDate": "2026-05-21",
+                    "grade": 18,
+                    "status": "Calificado",
+                    "feedback": "Excelente resolución en papel.",
+                    "answers": []
+                  },
+                  {
+                    "id": "sub_ex2_2",
+                    "studentId": "5",
+                    "studentName": "Elena Silva",
+                    "submittedDate": "2026-05-21",
+                    "grade": 14,
+                    "status": "Calificado",
+                    "feedback": "Revisa los signos de la fórmula cuadrática.",
+                    "answers": []
+                  },
+                  {
+                    "id": "sub_ex2_3",
+                    "studentId": "2",
+                    "studentName": "Carlos Ruiz",
+                    "submittedDate": "2026-05-21",
+                    "grade": null,
+                    "status": "Pendiente",
+                    "feedback": "",
+                    "answers": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u2",
+        "name": "Bimestre II: Matrices y Determinantes",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w3",
+            "name": "Semana 1: Introducción a Matrices",
+            "visible": true,
+            "materials": [
+              { "id": "m3", "title": "Diapositivas: Introducción a las Matrices", "type": "pdf", "fileSize": "4.1 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t2",
+                "title": "Operaciones con Matrices 3x3",
+                "description": "Realizar los ejercicios de suma, resta y multiplicación de matrices del archivo adjunto.",
+                "dueDate": "2026-07-20",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub4", "studentName": "Lucía Mendoza", "studentId": "1", "submittedDate": "2026-07-18", "fileName": "mendoza_matrices.pdf", "grade": 19, "status": "Calificado", "feedback": "Impecable resolución de las matrices inversas." },
+                  { "id": "s_sub5", "studentName": "Carlos Ruiz", "studentId": "2", "submittedDate": "2026-07-19", "fileName": "carlos_ruiz_matrices.pdf", "grade": 12, "status": "Calificado", "feedback": "Cuidado al multiplicar filas por columnas, revisa la teoría de multiplicación." }
+                ]
+              }
+            ],
+            "exams": [
+              {
+                "id": "ex3",
+                "title": "Práctica Virtual: Operaciones de Matrices",
+                "examType": "digital",
+                "category": "practice",
+                "dueDate": "2026-05-29",
+                "visible": true,
+                "questions": [
+                  {
+                    "id": "q4",
+                    "type": "multiple",
+                    "text": "¿Cómo se llama la matriz que tiene unos en la diagonal principal y ceros en el resto?",
+                    "options": ["Matriz Nula", "Matriz Identidad", "Matriz Transpuesta", "Matriz Diagonal"],
+                    "correctOptionIndex": 1,
+                    "points": 10
+                  },
+                  {
+                    "id": "q5",
+                    "type": "written",
+                    "text": "Define qué es una matriz transpuesta.",
+                    "points": 10
+                  }
+                ],
+                "submissions": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c1_1", "title": "Material para la siguiente sesión", "content": "Por favor traigan compás y regla de 30cm para la clase de geometría del jueves.", "date": "2026-05-19", "sender": "Alonso Valdivia" },
+      { "id": "a_c1_2", "title": "Fecha del Examen Bimestral", "content": "El examen del primer bimestre será el próximo lunes 25 de mayo. Estudiar ecuaciones de segundo grado.", "date": "2026-05-18", "sender": "Alonso Valdivia" }
+    ]
+  },
+  {
+    "id": "c2",
+    "courseName": "Ciencia y Tecnología",
+    "speciality": "Ciencias",
+    "gradeName": "1er Año",
+    "sectionName": "Sección A",
+    "teacherName": "María Rostworowski",
+    "units": [
+      {
+        "id": "u3",
+        "name": "Bimestre I: El Método Científico",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w4",
+            "name": "Semana 1: Fases del Método Científico",
+            "visible": true,
+            "materials": [
+              { "id": "m4", "title": "Lectura: Historia del Método Científico", "type": "link", "url": "https://wikipedia.org/wiki/Scientific_method", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t3",
+                "title": "Informe de Laboratorio: Propiedades de la Materia",
+                "description": "Escribir un informe de laboratorio siguiendo los 6 pasos del método científico vistos en clase.",
+                "dueDate": "2026-06-20",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub6", "studentName": "Lucía Mendoza", "studentId": "1", "submittedDate": "2026-06-19", "fileName": "laboratorio_propiedades_mendoza.pdf", "grade": 20, "status": "Calificado", "feedback": "Perfecto uso de las normas de citación y diseño de gráficos." },
+                  { "id": "s_sub7", "studentName": "Elena Silva", "studentId": "5", "submittedDate": "2026-06-20", "fileName": "elena_silva_lab1.pdf", "grade": null, "status": "Pendiente", "feedback": "" }
+                ]
+              }
+            ],
+            "exams": [
+              {
+                "id": "ex_c2_1",
+                "title": "Control Escrito: Fases del Método",
+                "examType": "physical",
+                "category": "practice",
+                "dueDate": "2026-05-25",
+                "visible": true,
+                "submissions": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c2_1", "title": "Buzón de entrega de Informe habilitado", "content": "Ya pueden subir sus informes de laboratorio en formato PDF. Tienen hasta las 11:59 PM.", "date": "2026-05-19", "sender": "María Rostworowski" }
+    ]
+  },
+  {
+    "id": "c3",
+    "courseName": "Comunicación (Lenguaje)",
+    "speciality": "Letras",
+    "gradeName": "1er Año",
+    "sectionName": "Sección A",
+    "teacherName": "César Vallejo",
+    "units": [
+      {
+        "id": "u4",
+        "name": "Bimestre I: Literatura Clásica",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w5",
+            "name": "Semana 1: Épica Griega y La Odisea",
+            "visible": true,
+            "materials": [
+              { "id": "m5", "title": "Resumen Analítico: La Odisea", "type": "pdf", "fileSize": "1.8 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t4",
+                "title": "Análisis Literario: Canto IX",
+                "description": "Realizar un ensayo argumentativo de 500 palabras analizando la figura del héroe Odiseo en el Canto IX.",
+                "dueDate": "2026-06-25",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub8", "studentName": "Lucía Mendoza", "studentId": "1", "submittedDate": "2026-06-24", "fileName": "odisea_canto9_mendoza.pdf", "grade": 17, "status": "Calificado", "feedback": "Buena argumentación e hilo conductor claro." },
+                  { "id": "s_sub9", "studentName": "Carlos Ruiz", "studentId": "2", "submittedDate": "2026-06-25", "fileName": "ruiz_ensayo_odisea.pdf", "grade": 14, "status": "Calificado", "feedback": "El ensayo cumple con el formato, pero falta profundizar en el rol de Polifemo." }
+                ]
+              }
+            ],
+            "exams": [
+              {
+                "id": "ex_c3_1",
+                "title": "Examen Bimestral: Literatura Clásica",
+                "examType": "digital",
+                "category": "bimestral",
+                "dueDate": "2026-05-28",
+                "visible": true,
+                "questions": [
+                  {
+                    "id": "q_com1",
+                    "type": "multiple",
+                    "text": "¿Quién escribió 'La Odisea'?",
+                    "options": ["Sófocles", "Homero", "Esquilo", "Eurípides"],
+                    "correctOptionIndex": 1,
+                    "points": 5
+                  },
+                  {
+                    "id": "q_com2",
+                    "type": "multiple",
+                    "text": "¿Cómo se llama el cíclope que ciega Odiseo?",
+                    "options": ["Polifemo", "Antífolo", "Euríalo", "Telémaco"],
+                    "correctOptionIndex": 0,
+                    "points": 5
+                  },
+                  {
+                    "id": "q_com3",
+                    "type": "written",
+                    "text": "Describe el rol de Penélope durante la ausencia de su esposo.",
+                    "points": 10
+                  }
+                ],
+                "submissions": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c3_1", "title": "Lectura adicional: La Odisea", "content": "Se ha subido un resumen en PDF del Canto IX. No olviden leerlo para participar en el foro.", "date": "2026-05-18", "sender": "César Vallejo" }
+    ]
+  },
+  {
+    "id": "c4",
+    "courseName": "Aritmética",
+    "speciality": "Ciencias",
+    "gradeName": "1er Grado",
+    "sectionName": "Sección A",
+    "teacherName": "Rocío Medina",
+    "units": [
+      {
+        "id": "u5",
+        "name": "Bimestre I: Adición y Sustracción básica",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w6",
+            "name": "Semana 1: Aprendiendo a Sumar",
+            "visible": true,
+            "materials": [
+              { "id": "m6", "title": "Ficha didáctica: Sumando con Frutas", "type": "pdf", "fileSize": "3.2 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t5",
+                "title": "Problemas de Restas Ilustradas",
+                "description": "Resolver las restas tachando las figuras correspondientes en la ficha impresa.",
+                "dueDate": "2026-06-18",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub10", "studentName": "Lucía Mendoza", "studentId": "1", "submittedDate": "2026-06-17", "fileName": "restas_lucia.pdf", "grade": 20, "status": "Calificado", "feedback": "¡Excelente dibujando y restando!" }
+                ]
+              }
+            ],
+            "exams": []
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c4_1", "title": "Práctica con ábacos", "content": "Mañana usaremos los ábacos de colores. Por favor asegúrense de traerlos en la mochila.", "date": "2026-05-19", "sender": "Rocío Medina" }
+    ]
+  },
+  {
+    "id": "c5",
+    "courseName": "Comprensión Lectora",
+    "speciality": "Letras",
+    "gradeName": "1er Grado",
+    "sectionName": "Sección A",
+    "teacherName": "Julio Ramón Ribeyro",
+    "units": [
+      {
+        "id": "u6",
+        "name": "Bimestre I: Cuentos Infantiles",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w7",
+            "name": "Semana 1: Fábulas Clásicas",
+            "visible": true,
+            "materials": [
+              { "id": "m7", "title": "Cuento en Video: El León y el Ratón", "type": "video", "url": "https://youtube.com/watch?v=mock2", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t6",
+                "title": "Preguntas del Cuento: La Promesa del Ratón",
+                "description": "Responder las 3 preguntas sencillas sobre la lección que aprendió el león.",
+                "dueDate": "2026-06-22",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub11", "studentName": "Carlos Ruiz", "studentId": "2", "submittedDate": "2026-06-21", "fileName": "comprension_carlos.pdf", "grade": 18, "status": "Calificado", "feedback": "¡Muy bien! Comprendiste muy bien el valor de la amistad." }
+                ]
+              }
+            ],
+            "exams": []
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c5_1", "title": "Video del cuento disponible", "content": "El video animado del cuento 'El León y el Ratón' ya está listo para ver en casa.", "date": "2026-05-19", "sender": "Julio Ramón Ribeyro" }
+    ]
+  },
+  {
+    "id": "c6",
+    "courseName": "Ciencias y Ambiente",
+    "speciality": "Ciencias",
+    "gradeName": "1er Grado",
+    "sectionName": "Sección B",
+    "teacherName": "Rocío Medina",
+    "units": [
+      {
+        "id": "u7",
+        "name": "Bimestre I: Las Plantas y sus Partes",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w8",
+            "name": "Semana 1: Germinando una Semilla",
+            "visible": true,
+            "materials": [
+              { "id": "m8", "title": "Manual: Germinación del Frejol", "type": "pdf", "fileSize": "1.5 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t7",
+                "title": "Bitácora de Germinación",
+                "description": "Tomar fotos al vaso con algodón y registrar el crecimiento de la raíz y tallo durante 7 días.",
+                "dueDate": "2026-06-28",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub12", "studentName": "Elena Silva", "studentId": "5", "submittedDate": "2026-06-27", "fileName": "germinacion_elena.pdf", "grade": 19, "status": "Calificado", "feedback": "Hermosas fotos de la planta, sigue cuidándola." }
+                ]
+              }
+            ],
+            "exams": []
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c6_1", "title": "Revisión de la semilla de frejol", "content": "Recuerden regar su frejolito con gotitas de agua y colocarlo cerca a la ventana.", "date": "2026-05-19", "sender": "Rocío Medina" }
+    ]
+  },
+  {
+    "id": "c7",
+    "courseName": "Geometría Básica",
+    "speciality": "Ciencias",
+    "gradeName": "2do Grado",
+    "sectionName": "Sección Única",
+    "teacherName": "Alonso Valdivia",
+    "units": [
+      {
+        "id": "u8",
+        "name": "Bimestre I: Figuras Bidimensionales",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w9",
+            "name": "Semana 1: Polígonos Regulares",
+            "visible": true,
+            "materials": [
+              { "id": "m9", "title": "Presentación: Polígonos Regulares", "type": "pdf", "fileSize": "2.8 MB", "url": "https://url.pdf", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t8",
+                "title": "Maqueta de Formas Geométricas",
+                "description": "Construir un triángulo, un cuadrado y un pentágono usando palitos de chupete.",
+                "dueDate": "2026-06-30",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub13", "studentName": "Jorge Gutiérrez", "studentId": "4", "submittedDate": "2026-06-29", "fileName": "foto_maqueta_jorge.pdf", "grade": null, "status": "Pendiente", "feedback": "" }
+                ]
+              }
+            ],
+            "exams": []
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c7_1", "title": "Materiales para la maqueta", "content": "Traer palitos de helado y goma escolar para la clase de mañana miércoles.", "date": "2026-05-19", "sender": "Alonso Valdivia" }
+    ]
+  },
+  {
+    "id": "c8",
+    "courseName": "Psicomotricidad",
+    "speciality": "Desarrollo",
+    "gradeName": "3 Años",
+    "sectionName": "Sección Abejitas",
+    "teacherName": "Gabriela Mistral",
+    "units": [
+      {
+        "id": "u9",
+        "name": "Bimestre I: Coordinación Visomotriz",
+        "visible": true,
+        "weeks": [
+          {
+            "id": "w10",
+            "name": "Semana 1: Motricidad Fina",
+            "visible": true,
+            "materials": [
+              { "id": "m10", "title": "Video de Ejercicios: Ensartar Cuentas", "type": "video", "url": "https://youtube.com/watch?v=mock3", "visible": true }
+            ],
+            "tasks": [
+              {
+                "id": "t9",
+                "title": "Enhebrado de Fideos",
+                "description": "Grabar un video de 30 segundos donde el niño logre enhebrar fideos canuto en un pasador.",
+                "dueDate": "2026-06-15",
+                "visible": true,
+                "submissions": [
+                  { "id": "s_sub14", "studentName": "Mariana López", "studentId": "3", "submittedDate": "2026-06-14", "fileName": "video_mariana_enhebrado.mp4", "grade": 20, "status": "Calificado", "feedback": "¡Excelente destreza y pinza fina!" }
+                ]
+              }
+            ],
+            "exams": []
+          }
+        ]
+      }
+    ],
+    "announcements": [
+      { "id": "a_c8_1", "title": "Ropa cómoda para ejercicios", "content": "Mañana los niños deben asistir con el buzo de la institución para realizar las actividades de psicomotricidad.", "date": "2026-05-19", "sender": "Gabriela Mistral" }
+    ]
+  }
+]

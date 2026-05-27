@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-blue: #0055B8;
+  
+  /* Dynamic Theme Colors */
+  --color-brand-gray-bg: var(--theme-bg);
+  --color-surface: var(--theme-surface);
+  --color-brand-gray-dark: var(--theme-text-primary);
+  --color-brand-gray-light: var(--theme-text-secondary);
+  --color-brand-gray-border: var(--theme-border);
+  
+  --color-module-matricula: #93D500;
+  --color-module-cursos: #FFA400;
+  --color-module-alumnos: #FFC107;
+  --color-module-profesores: #FFA400;
+  --color-module-contenido: #0055B8;
+  --color-module-comunicado: #93D500;
+  
+  --color-state-danger: #DB0316;
+  --color-state-active: #93D500;
+  
+  --animate-border-flow: border-flow 2.5s ease-in-out infinite alternate;
+
+  @keyframes border-flow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+  }
+}
+
+:root {
+  --theme-bg: #F5F5F5;
+  --theme-surface: #ffffff;
+  --theme-text-primary: #4D4C4C;
+  --theme-text-secondary: #707070;
+  --theme-border: #DEDCDC;
+}
+
+.dark {
+  --theme-bg: #111827;
+  --theme-surface: #1F2937;
+  --theme-text-primary: #F9FAFB;
+  --theme-text-secondary: #9CA3AF;
+  --theme-border: #374151;
+}
+
+body {
+  background-color: var(--theme-bg);
+  color: var(--theme-text-primary);
+  font-family: 'Inter', 'Roboto', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media print {
+  /* Oculta navegación y elementos innecesarios */
+  nav,
+  header,
+  .navbar,
+  [class*="navbar"],
+  [class*="header"],
+  .sidebar,
+  button {
+    display: none !important;
+  }
+
+  /* Opcional: ajusta márgenes de impresión */
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Asegúrate que el contenido a imprimir sea visible */
+  main,
+  [class*="StepConfirmation"],
+  .enrollment-content {
+    display: block !important;
+  }
+}
